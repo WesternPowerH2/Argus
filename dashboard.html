@@ -196,6 +196,42 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Malgun Gothic',san
 
 <script>
 const briefs = [
+  { date:'2026-12-07', label:'12월 7일', day:'월', hot:true, tags:'전 지역 보합 · OCP 첫 러시아산 도입(2022년 이후) · 바레인 GPIC 재가동 · 유럽 원가 8주 $1,000 초과 · 인도 IOC 그린암모니아 50만t · IMO NZF 불발',
+    ocrUrl:'https://docs.google.com/document/d/1t2PKe644-I3cpwDVhuVCN4JAGd3bTfjCxK-veIjKJ6M/edit?usp=drivesdk',
+    prices:{me:545, ea:590, nwe:840, usg:695, jklab:888.59}, chg:{me:'nc', ea:'nc', nwe:'nc', usg:'nc'},
+    issues:[
+      {type:'hot', text:'OCP, 2022년 이후 첫 러시아산 암모니아 도입'},
+      {type:'hot', text:'바레인 GPIC(연 46.2만t) 재가동'},
+      {type:'', text:'전 지역 보합 — 유럽 원가 8주 $1,000 초과'},
+      {type:'pol', text:'인도 IOC 그린암모니아 50만t · IMO NZF 불발'}
+    ], monitor:'□ 러시아산 서방 복귀 □ GPIC 재가동 □ 유럽 감산 □ IMO NZF' },
+  { date:'2026-12-04', label:'12월 4일', day:'금', hot:true, tags:'전 지역 보합 · 파나마 운하 흘수 제한 12/27~ · 우크라 Cherkasy Azot 중단 · Nutrien Geismar 재가동 · 인도 요소 150만t 입찰 · 유황가 급락',
+    ocrUrl:'https://docs.google.com/document/d/1y0wwBtAbjxPSPguZxJA7SYA0FtZA3u2V7XLe2HKe-xs/edit?usp=drivesdk',
+    prices:{me:545, ea:590, nwe:840, usg:695, jklab:888.59}, chg:{me:'nc', ea:'nc', nwe:'nc', usg:'nc'},
+    issues:[
+      {type:'hot', text:'파나마 운하 흘수 제한 재도입(12/27~, 49ft)'},
+      {type:'hot', text:'우크라 Cherkasy Azot(연 160만t) 가동 중단'},
+      {type:'', text:'전 지역 보합 · Nutrien Geismar 재가동'},
+      {type:'pol', text:'인도 요소 150만t 입찰 · 유황가 급락'}
+    ], monitor:'□ 파나마 흘수 □ Cherkasy 중단 □ Geismar 재가동 □ 인도 요소 입찰' },
+  { date:'2026-12-03', label:'12월 3일', day:'목', hot:true, tags:'중동 $545(+5) · NWE 주간 $805~850(+20) · 북아프리카 $755(+20) · 인도 $620 2월분 체결 · 동아시아 주간 +7.5 · CBAM 27a 요건 강화 · 이란 Hengam 중단',
+    ocrUrl:'https://docs.google.com/document/d/1ySdQ0u1Ma-yiOuRPyD09PGNtQXVS5-e0JI-1wQWbtDc/edit?usp=drivesdk',
+    prices:{me:545, ea:590, nwe:840, usg:695, jklab:888.59}, chg:{me:'+5', ea:'nc', nwe:'nc', usg:'nc'},
+    issues:[
+      {type:'hot', text:'주간 상승 — NWE $805~850(+20)·북아프리카 $755(+20)'},
+      {type:'hot', text:'인도, 중국산 2월분 $620 cfr 매입'},
+      {type:'', text:'중동 $545(+5) — 계약가 상승 반영'},
+      {type:'pol', text:'CBAM 27a 유예 요건 강화 · Orica 수소허브 대출'}
+    ], monitor:'□ 유럽 감산 □ 인도 $620 □ 인니 Kaltim 정비 □ 이란 Hengam' },
+  { date:'2026-12-02', label:'12월 2일', day:'수', hot:false, tags:'전 지역 보합 · 즉시 공급 부족 · 사우디 수출 전쟁 전 40% · 중국 한국향 선호 · H2Global 입찰 70~80% 이탈 · CF Faustina 인수',
+    ocrUrl:'https://docs.google.com/document/d/10ApFXNtqaCyEYglqXefdAGUr78hM9J1XdT2JWr5pLPg/edit?usp=drivesdk',
+    prices:{me:540, ea:590, nwe:840, usg:695, jklab:888.59}, chg:{me:'nc', ea:'nc', nwe:'nc', usg:'nc'},
+    issues:[
+      {type:'hot', text:'즉시 공급 부족 — 전 지역 보합, 1월물 협상'},
+      {type:'hot', text:'사우디 수출 10월 7.1만t·11월 7.6만t(전쟁 전 40%)'},
+      {type:'', text:'중국 오퍼 $480~550 fob — 한국향 선호'},
+      {type:'pol', text:'H2Global 입찰 70~80% 이탈 · CF Faustina 인수'}
+    ], monitor:'□ 사우디 수출 회복 □ 중국 한국향 □ 1월물 협상 □ H2Global 이탈' },
   { date:'2026-12-01', label:'12월 1일', day:'화', hot:true, tags:'전 지역 보합 · EU CBAM 27a 유예조항 축소 · JKLAB 888.59(-4.69) · 중국 $530 fob 할인 의향 · IMO NZF 합의 난항 · 후티 평화안',
     ocrUrl:'https://docs.google.com/document/d/1bC7MlDpY0mk4vYBRUD6OCIXlchj3Mjq-rwp1TJsxs3o/edit?usp=drivesdk',
     prices:{me:540, ea:590, nwe:840, usg:695, jklab:888.59}, chg:{me:'nc', ea:'nc', nwe:'nc', usg:'nc'},
