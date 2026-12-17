@@ -196,6 +196,51 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Malgun Gothic',san
 
 <script>
 const briefs = [
+  { date:'2026-12-16', label:'12월 16일', day:'수', hot:true, tags:'전 지역 보합 · 알제리 수출 통관 중단 · Arzew 3척 지연 우려 · CF 선불가 $825/st · GSFC 입찰 연장',
+    ocrUrl:'https://docs.google.com/document/d/1O6yhSL3UFe0pzfXBXjnS72nNzympyIeR4KsIS6KWB54/edit?usp=drivesdk',
+    prices:{me:545, ea:595, nwe:840, usg:695, jklab:877.03}, chg:{me:'nc', ea:'nc', nwe:'nc', usg:'nc'},
+    issues:[
+      {type:'hot', text:'알제리 암모니아 수출 통관 일시 중단'},
+      {type:'', text:'Arzew 3척 지연 우려 — NWE 상방 압력'},
+      {type:'', text:'CF 美 내륙 선불가 $825/st(+35)'},
+      {type:'', text:'동아시아 $595 수요 약세 · GSFC 입찰 연장'}
+    ], monitor:'□ 알제리 통관 재개 □ NWE 가격 □ 美 내수 □ GSFC 입찰' },
+  { date:'2026-12-15', label:'12월 15일', day:'화', hot:true, tags:'전 지역 보합 · LFC 2027년 60~65만t 계약 · JKLAB 877.03(+2.48) · CIP 멕시코 Helax 취소',
+    ocrUrl:'https://docs.google.com/document/d/1lPeTRUGKGrNxlhq3wqvoSMODQyKMb_OShx5eD7xwCTI/edit?usp=drivesdk',
+    prices:{me:545, ea:595, nwe:840, usg:695, jklab:877.03}, chg:{me:'nc', ea:'nc', nwe:'nc', usg:'nc'},
+    issues:[
+      {type:'hot', text:'LFC 2027년 공급계약 60~65만t'},
+      {type:'', text:'JKLAB 877.03(+2.48) · 1월물 미체결'},
+      {type:'', text:'모로코 1월 12.5만t 확정'},
+      {type:'pol', text:'CIP 멕시코 Helax 취소 · 英 수소정책 전환'}
+    ], monitor:'□ LFC 계약 □ JKLAB 상승 □ 중국 공급 □ 해외 그린 프로젝트' },
+  { date:'2026-12-14', label:'12월 14일', day:'월', hot:true, tags:'전 지역 보합 · 이수화학 울산 크래킹 FID · 호르무즈 공격 3건 · 美 1월 오퍼 $700+ · 연말 조기마감 확정',
+    ocrUrl:'https://docs.google.com/document/d/1Srxw_BvvNtAG2qs2rIt8l3YUIoxDor714uN-HmkdKrk/edit?usp=drivesdk',
+    prices:{me:545, ea:595, nwe:840, usg:695, jklab:874.55}, chg:{me:'nc', ea:'nc', nwe:'nc', usg:'nc'},
+    issues:[
+      {type:'hot', text:'이수화학 울산 암모니아 크래킹 FID'},
+      {type:'hot', text:'호르무즈 유조선 공격 지속(3건)'},
+      {type:'', text:'공급 부족 거래 정체 · 동아시아 $600 저항'},
+      {type:'pol', text:'美 비료 가격 의무보고 · 연말 조기마감'}
+    ], monitor:'□ 이수 크래킹 □ 호르무즈 □ 동아시아 $600 □ 美 1월물' },
+  { date:'2026-12-11', label:'12월 11일', day:'금', hot:false, tags:'전 지역 보합 · 1월물 관망 · TTF $24 하회 · 우스트루가 드론 피해 · 日 컨소시엄 BWEK 인수',
+    ocrUrl:'https://docs.google.com/document/d/1EFIPx9PyxuQiUwLc-B3y-h_WgNdBdvBertpJ8jM_lZg/edit?usp=drivesdk',
+    prices:{me:545, ea:595, nwe:840, usg:695, jklab:874.55}, chg:{me:'nc', ea:'nc', nwe:'nc', usg:'nc'},
+    issues:[
+      {type:'', text:'전 지역 보합 — 1월물 방향성 관망'},
+      {type:'', text:'TTF $24 하회 — 유럽 원가 부담 완화'},
+      {type:'', text:'동아시아 1월 인도분 타진, 수요 급하지 않음'},
+      {type:'pol', text:'우스트루가 드론 피해 · 日 BWEK 인수'}
+    ], monitor:'□ TTF 추이 □ 1월물 체결 □ 우스트루가 □ 인도 수요' },
+  { date:'2026-12-10', label:'12월 10일', day:'목', hot:true, tags:'동아시아 $595(+5) · 12월물 매진 · NWE 주간 +7.5 · 중국 fob -10 · OCP 러시아산 도입 · 美 비료사 담합 소송',
+    ocrUrl:'https://docs.google.com/document/d/1eGK93iDnBklXDivcK7q0nVKsuwjq0PCv7KmwNJY-cGA/edit?usp=drivesdk',
+    prices:{me:545, ea:595, nwe:840, usg:695, jklab:874.55}, chg:{me:'nc', ea:'+5', nwe:'nc', usg:'nc'},
+    issues:[
+      {type:'hot', text:'공급 부족 강세 — 12월물 매진, 1월물 관망'},
+      {type:'hot', text:'동아시아 $595(+5) — 판매자 $600 이상 목표'},
+      {type:'', text:'OCP 러시아산 12/19 도착 · 중국산 모로코행'},
+      {type:'pol', text:'美 비료사 담합 소송 · 호르무즈 보험료 상승'}
+    ], monitor:'□ 동아시아 $600 □ 1월물 체결 □ 러시아산 모로코 도착 □ 호르무즈 보험료' },
   { date:'2026-12-09', label:'12월 9일', day:'수', hot:false, tags:'전 지역 보합 · 1월물 체결 임박 · NWE 원가 $1,005(-66) · 알제리 $840 목표 · OCP 러시아산 추가 · Yara CCS',
     ocrUrl:'https://docs.google.com/document/d/1-45lh8hJGyb6xNZd8b42vNuVecCoXw4xvDdtkrUN0LU/edit?usp=drivesdk',
     prices:{me:545, ea:590, nwe:840, usg:695, jklab:874.55}, chg:{me:'nc', ea:'nc', nwe:'nc', usg:'nc'},
